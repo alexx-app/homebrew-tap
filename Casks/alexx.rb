@@ -1,8 +1,8 @@
 # alexx-app/homebrew-tap 의 Casks/alexx.rb 원본.
-# prod 릴리즈(desktop/scripts/release-desktop.sh 게시 단계)가 0.3.18·5eac4d6aa6db9198cb70784b6c3767f10787a4f6d64503158d74323cbd4185fa 을 채워 탭에 올린다 — 탭에서 직접 고치지 않는다.
+# prod 릴리즈(desktop/scripts/release-desktop.sh 게시 단계)가 0.3.19·09f7500a81c5a320a1d65b7e6f15af174c750d4038df2af18e4fea9a0f46f6b9 을 채워 탭에 올린다 — 탭에서 직접 고치지 않는다.
 cask "alexx" do
-  version "0.3.18"
-  sha256 "5eac4d6aa6db9198cb70784b6c3767f10787a4f6d64503158d74323cbd4185fa"
+  version "0.3.19"
+  sha256 "09f7500a81c5a320a1d65b7e6f15af174c750d4038df2af18e4fea9a0f46f6b9"
 
   url "https://github.com/alexx-app/alexx-release-desktop/releases/download/prd/desktop/v#{version}/Alexx_#{version}_universal.dmg"
   name "Alexx"
